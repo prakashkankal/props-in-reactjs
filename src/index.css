@@ -1,0 +1,122 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html, body{
+  width: 100vw;
+  height: 100vh
+}
+.parent{
+  display: flex;
+  flex-wrap: wrap;
+}
+#card{
+  width: 300px;
+  height: 350px;
+  background-color: rgb(249, 249, 249);
+  margin: 20px;
+  border-radius: 20px;
+  box-shadow: 1px 1px 20px gray;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  
+}
+
+#top{
+  width: 100%;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#top img{
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 50%;
+  padding: 8px;
+  border: 1px solid rgb(129, 129, 129);
+}
+
+#top button{
+  width: 60px;
+  height: 30px;
+  background-color: transparent;
+  border: 2px solid rgba(211, 211, 211, 0.7);
+  color: gray;
+  border-radius: 10px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  font-size: 0.9rem;
+}
+
+#center {
+  width: 100%;
+  padding: 0px 15px;
+  margin-bottom: 80px;
+  /* border: 2px solid red; */
+}
+
+#center h3{
+  margin: 5px 0px;
+  font-weight: 500;
+}
+
+#center h3 span{
+  font-size: 0.8rem;
+  color: rgb(171, 171, 171);
+  margin-left: 5px;
+}
+
+#center h2{
+  font-weight: 700;
+  padding: 5px 0px;
+}
+
+#center #info{
+  display: flex;
+  gap: 20px;
+}
+
+#center #info p{
+  background-color: rgb(222, 222, 222);
+  padding: 3px 10px;
+  border-radius: 10px;
+}
+
+#bottom{
+  width: 90%;
+  border-top: 2px solid rgb(205, 205, 205);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#bottom #price{
+  padding: 10px;
+}
+
+#bottom #price h3{
+  font-weight: 500;
+}
+
+#bottom #price p{
+  font-size: 0.8rem;
+  color: rgb(144, 144, 144);
+}
+
+#bottom button{
+  width: 100px;
+  height: 30px;
+  background-color: rgba(0, 0, 0, 0.69);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+}
